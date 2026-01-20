@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Approach Section - NOVA Recruiting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .approach-section {
+            padding: 80px 24px;
+            background: white;
+        }
+        
+        .approach-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .approach-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+        
+        .approach-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #111827;
+        }
+        
+        @media (min-width: 640px) {
+            .approach-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .approach-title {
+                font-size: 3rem;
+            }
+        }
+        
+        .approach-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        
+        @media (min-width: 768px) {
+            .approach-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .approach-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        
+        .approach-item {
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .approach-icon-wrapper {
+            position: relative;
+            margin-bottom: 24px;
+        }
+        
+        .approach-icon-bg {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+            border-radius: 16px;
+            margin: 0 auto;
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(13, 148, 136, 0.3);
+        }
+        
+        .approach-item:hover .approach-icon-bg {
+            transform: scale(1.1);
+        }
+        
+        .approach-icon {
+            width: 40px;
+            height: 40px;
+            color: white;
+        }
+        
+        .approach-item-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 12px;
+        }
+        
+        .approach-item-description {
+            color: #4b5563;
+            line-height: 1.75;
+        }
+    </style>
+</head>
+<body>
+    <section class="approach-section">
+        <div class="approach-container">
+            <div class="approach-header">
+                <h2 class="approach-title">Our Approach to Solving Your Challenges</h2>
+            </div>
+            
+            <div class="approach-grid">
+                <div class="approach-item">
+                    <div class="approach-icon-wrapper">
+                        <div class="approach-icon-bg">
+                            <svg class="approach-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="approach-item-title">Targeted Campaigns</h3>
+                    <p class="approach-item-description">
+                        Our campaigns reach active & passive candidates, career switchers, high performers, and niche experts.
+                    </p>
+                </div>
+                
+                <div class="approach-item">
+                    <div class="approach-icon-wrapper">
+                        <div class="approach-icon-bg">
+                            <svg class="approach-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="approach-item-title">Screening & Evaluation</h3>
+                    <p class="approach-item-description">
+                        Human interviews ensure skills, motivation, and cultural fit.
+                    </p>
+                </div>
+                
+                <div class="approach-item">
+                    <div class="approach-icon-wrapper">
+                        <div class="approach-icon-bg">
+                            <svg class="approach-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="approach-item-title">CVs & Summaries</h3>
+                    <p class="approach-item-description">
+                        Review candidate insights before any agreement.
+                    </p>
+                </div>
+                
+                <div class="approach-item">
+                    <div class="approach-icon-wrapper">
+                        <div class="approach-icon-bg">
+                            <svg class="approach-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="approach-item-title">Fast Turnaround</h3>
+                    <p class="approach-item-description">
+                        First qualified candidates delivered in 3–5 business days.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
