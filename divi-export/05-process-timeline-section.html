@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Timeline Section - NOVA Recruiting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .process-section {
+            padding: 80px 24px;
+            background: white;
+        }
+        
+        .process-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .process-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+        
+        .process-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+        
+        @media (min-width: 640px) {
+            .process-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .process-title {
+                font-size: 3rem;
+            }
+        }
+        
+        .process-subtitle {
+            font-size: 1.25rem;
+            color: #4b5563;
+        }
+        
+        .process-timeline {
+            position: relative;
+        }
+        
+        .timeline-line {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: #ccfbf1;
+        }
+        
+        @media (min-width: 1024px) {
+            .timeline-line {
+                display: block;
+            }
+        }
+        
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+        }
+        
+        .process-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+        
+        @media (min-width: 1024px) {
+            .process-step {
+                flex-direction: row;
+            }
+            
+            .process-step:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        @media (min-width: 1024px) {
+            .step-content {
+                padding-right: 48px;
+            }
+            
+            .process-step:nth-child(even) .step-content {
+                padding-right: 0;
+                padding-left: 48px;
+            }
+        }
+        
+        .step-card {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #f3f4f6;
+        }
+        
+        @media (min-width: 1024px) {
+            .step-card {
+                text-align: right;
+            }
+            
+            .process-step:nth-child(even) .step-card {
+                text-align: left;
+            }
+        }
+        
+        .step-day-wrapper {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        
+        @media (min-width: 1024px) {
+            .step-day-wrapper {
+                justify-content: flex-end;
+            }
+            
+            .process-step:nth-child(even) .step-day-wrapper {
+                justify-content: flex-start;
+            }
+        }
+        
+        .step-calendar-icon {
+            width: 24px;
+            height: 24px;
+            color: #0d9488;
+            margin-right: 12px;
+        }
+        
+        .step-day {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: #0d9488;
+        }
+        
+        .step-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 12px;
+        }
+        
+        .step-description {
+            color: #4b5563;
+            line-height: 1.75;
+        }
+        
+        .step-dot-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 64px;
+            height: 64px;
+            background: #0d9488;
+            border-radius: 50%;
+            box-shadow: 0 10px 15px -3px rgba(13, 148, 136, 0.3);
+            flex-shrink: 0;
+            z-index: 10;
+        }
+        
+        .step-dot-icon {
+            width: 32px;
+            height: 32px;
+            color: white;
+        }
+        
+        .step-spacer {
+            display: none;
+        }
+        
+        @media (min-width: 1024px) {
+            .step-spacer {
+                display: block;
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="process-section">
+        <div class="process-container">
+            <div class="process-header">
+                <h2 class="process-title">How It Works</h2>
+                <p class="process-subtitle">Your Timeline to Success</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-content">
+                            <div class="step-card">
+                                <div class="step-day-wrapper">
+                                    <svg class="step-calendar-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="step-day">Day 1</span>
+                                </div>
+                                <h3 class="step-title">Campaign Launch</h3>
+                                <p class="step-description">We start targeted campaigns to reach qualified candidates across multiple platforms.</p>
+                            </div>
+                        </div>
+                        <div class="step-dot-wrapper">
+                            <svg class="step-dot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-spacer"></div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-content">
+                            <div class="step-card">
+                                <div class="step-day-wrapper">
+                                    <svg class="step-calendar-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="step-day">Day 2-3</span>
+                                </div>
+                                <h3 class="step-title">Screening & Interviews</h3>
+                                <p class="step-description">Our team conducts initial screenings and in-depth interviews with interested candidates.</p>
+                            </div>
+                        </div>
+                        <div class="step-dot-wrapper">
+                            <svg class="step-dot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-spacer"></div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-content">
+                            <div class="step-card">
+                                <div class="step-day-wrapper">
+                                    <svg class="step-calendar-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="step-day">Day 3-4</span>
+                                </div>
+                                <h3 class="step-title">CV & Evaluation</h3>
+                                <p class="step-description">You receive CVs with detailed evaluations including skills, motivation, and cultural fit assessments.</p>
+                            </div>
+                        </div>
+                        <div class="step-dot-wrapper">
+                            <svg class="step-dot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-spacer"></div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-content">
+                            <div class="step-card">
+                                <div class="step-day-wrapper">
+                                    <svg class="step-calendar-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="step-day">Day 4-5</span>
+                                </div>
+                                <h3 class="step-title">Client Review</h3>
+                                <p class="step-description">Review candidates at your pace and select the ones you want to interview.</p>
+                            </div>
+                        </div>
+                        <div class="step-dot-wrapper">
+                            <svg class="step-dot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-spacer"></div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-content">
+                            <div class="step-card">
+                                <div class="step-day-wrapper">
+                                    <svg class="step-calendar-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span class="step-day">Day 5</span>
+                                </div>
+                                <h3 class="step-title">Agreement & Interviews</h3>
+                                <p class="step-description">Sign the agreement for selected candidates and receive full contact details to schedule interviews.</p>
+                            </div>
+                        </div>
+                        <div class="step-dot-wrapper">
+                            <svg class="step-dot-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-spacer"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
