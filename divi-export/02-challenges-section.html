@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges Section - NOVA Recruiting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .challenges-section {
+            padding: 80px 24px;
+            background: #f9fafb;
+        }
+        
+        .challenges-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .challenges-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+        
+        .challenges-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+        
+        @media (min-width: 640px) {
+            .challenges-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .challenges-title {
+                font-size: 3rem;
+            }
+        }
+        
+        .challenges-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        
+        @media (min-width: 768px) {
+            .challenges-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .challenge-card {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #f3f4f6;
+            transition: all 0.3s ease;
+        }
+        
+        .challenge-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            transform: translateY(-4px);
+        }
+        
+        .challenge-icon-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 64px;
+            height: 64px;
+            background: #ccfbf1;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+        
+        .challenge-icon {
+            width: 32px;
+            height: 32px;
+            color: #0d9488;
+        }
+        
+        .challenge-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+        
+        .challenge-description {
+            color: #4b5563;
+            line-height: 1.75;
+        }
+    </style>
+</head>
+<body>
+    <section class="challenges-section">
+        <div class="challenges-container">
+            <div class="challenges-header">
+                <h2 class="challenges-title">Can You Relate to These Hiring Challenges?</h2>
+            </div>
+            
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <div class="challenge-icon-wrapper">
+                        <svg class="challenge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-title">Talent Shortages</h3>
+                    <p class="challenge-description">
+                        Two out of three businesses struggle with a shortage of skilled professionals, putting quality service at risk.
+                    </p>
+                </div>
+                
+                <div class="challenge-card">
+                    <div class="challenge-icon-wrapper">
+                        <svg class="challenge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-title">Employee Burnout</h3>
+                    <p class="challenge-description">
+                        Overloaded teams lead to low morale and high absenteeism, risking the loss of key talent and valuable expertise.
+                    </p>
+                </div>
+                
+                <div class="challenge-card">
+                    <div class="challenge-icon-wrapper">
+                        <svg class="challenge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-title">Lack of Applicants</h3>
+                    <p class="challenge-description">
+                        Despite significant investments, the right candidates remain elusive, hindering business growth and efficiency.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
