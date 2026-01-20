@@ -147,7 +147,7 @@ export const content = {
           answer: 'You receive detailed CVs with comprehensive evaluations including skills assessment, motivation analysis, and cultural fit insights before making any commitment.'
         },
         {
-          question: "What if we don't like a candidate after reviewing them?",
+          question: "What if we do not like a candidate after reviewing them?",
           answer: "No problem! You only sign agreements for candidates you want to interview. There is no obligation to proceed with any candidate you are not interested in."
         }
       ]
