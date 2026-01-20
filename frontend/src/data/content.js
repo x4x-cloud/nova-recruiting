@@ -154,7 +154,7 @@ export const content = {
     },
     guarantee: {
       title: '3 Month Replacement Guarantee',
-      description: 'If a hire doesn't meet expectations within the first three months, we provide a replacement at no additional cost. This ensures your investment is protected and builds confidence in every hire.'
+      description: 'If a hire does not meet expectations within the first three months, we provide a replacement at no additional cost. This ensures your investment is protected and builds confidence in every hire.'
     },
     about: {
       title: 'About NOVA',
