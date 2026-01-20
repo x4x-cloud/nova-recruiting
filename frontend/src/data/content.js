@@ -148,7 +148,7 @@ export const content = {
         },
         {
           question: "What if we don't like a candidate after reviewing them?",
-          answer: "No problem! You only sign agreements for candidates you want to interview. There's no obligation to proceed with any candidate you're not interested in."
+          answer: "No problem! You only sign agreements for candidates you want to interview. There is no obligation to proceed with any candidate you are not interested in."
         }
       ]
     },
